@@ -1,5 +1,5 @@
 ; Windows set-up wizard. Installs for the current user, so no administrator password is needed.
-; Built by build_installers.sh:  makensis -DVERSION=1.0.0 -DROOT=/path/to/heli-sim -DOUT=file.exe heli-sim.nsi
+; Built by build_installers.sh:  makensis -DVERSION=0.1.0 -DROOT=/path/to/heli-sim -DOUT=file.exe heli-sim.nsi
 Unicode true
 !include MUI2.nsh
 !include x64.nsh

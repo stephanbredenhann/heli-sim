@@ -6,7 +6,7 @@ run/main_scene="res://main.tscn"
 config/features=PackedStringArray("4.8", "C#", "Forward Plus")
 config/icon="res://installer/icon.png"
 config/windows_native_icon="res://installer/icon.ico"
-config/version="1.0.0"
+config/version="0.1.0"
 config/project_settings_override="user://renderer.cfg"
 boot_splash/bg_color=Color(0.07, 0.09, 0.11, 1)
 

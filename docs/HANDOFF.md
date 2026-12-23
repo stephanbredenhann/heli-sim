@@ -12,7 +12,7 @@
 - The simulated EdgeTX model is skipped for drones: its throttle hold curve would keep them from arming.
 
 ## Installers
-- `./build.sh`, then `installer/build_installers.sh [windows|linux|deb|arch|tarball]` fills `dist/`. `VERSION=1.0.1` sets the version; change it in `project.godot` and `export_presets.cfg` too.
+- `./build.sh`, then `installer/build_installers.sh [windows|linux|deb|arch|tarball]` fills `dist/`. `VERSION=0.1.1` sets the version; change it in `project.godot` and `export_presets.cfg` too.
 - Windows wizard: `installer/heli-sim.nsi`, built with NSIS 3.13 from Debian, unpacked in `tools/nsis` (not part of the source; fetch `nsis` and `nsis-common` again if it is missing).
 - Checked 2026-12-23: .deb on Debian 12 and Ubuntu 24.04, Arch package, tarball on Fedora, each installed, flown headless and removed in a clean container. Wizard, game and uninstaller checked in Wine 11.23, not on real Windows. In Wine do not disable `mscoree`, or .NET fails to start.
 - The game unpacks its .NET files into the user's cache folder on first start and refreshes them after an update.

@@ -1,6 +1,6 @@
 # Packs an already built Heli Sim. Run through installer/build_installers.sh, which lays out tree/ next to this file.
 pkgname=heli-sim
-pkgver=${VERSION:-1.0.0}
+pkgver=${VERSION:-0.1.0}
 pkgrel=1
 pkgdesc="Flight simulator for model helicopters and FPV racing drones"
 arch=(x86_64)

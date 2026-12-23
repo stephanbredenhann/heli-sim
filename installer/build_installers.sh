@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Packs the builds in build/ into dist/: Windows wizard, .deb, Arch package, and a tarball with an install script.
 # Run ./build.sh first. usage: installer/build_installers.sh [windows] [linux]
-set -euo pipefail; cd "$(dirname "$0")/.."; R=$PWD; V=${VERSION:-1.0.0}; mkdir -p dist; T=$(mktemp -d "$R/dist/.work.XXXX"); trap 'rm -r "$T"' EXIT; what=${*:-windows linux}
+set -euo pipefail; cd "$(dirname "$0")/.."; R=$PWD; V=${VERSION:-0.1.0}; mkdir -p dist; T=$(mktemp -d "$R/dist/.work.XXXX"); trap 'rm -r "$T"' EXIT; what=${*:-windows linux}
 
 windows() {
   mkdir "$T/art"; sed 's/$/\r/' README.md > "$T/art/README.txt"

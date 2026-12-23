@@ -20,12 +20,14 @@ Sizes, gearing, motors and blades follow published figures where they could be f
 
 ## Install
 
+Download the file for your computer from the [releases page](https://github.com/stephanbredenhann/heli-sim/releases).
+
 | Computer | File | How |
 | --- | --- | --- |
-| Windows 10 or 11 | `HeliSim-1.0.0-Windows-Setup.exe` | Double-click and follow the wizard. No administrator password needed. The file is not signed, so Windows may say it protected your PC: choose **More info**, then **Run anyway**. |
-| Debian, Ubuntu, Mint, Pop!_OS | `heli-sim_1.0.0_amd64.deb` | `sudo apt install ./heli-sim_1.0.0_amd64.deb` |
-| Arch, Omarchy, Manjaro, EndeavourOS | `heli-sim-1.0.0-1-x86_64.pkg.tar.zst` | `sudo pacman -U heli-sim-1.0.0-1-x86_64.pkg.tar.zst` |
-| Fedora, openSUSE and any other 64-bit Linux | `heli-sim-1.0.0-linux-x86_64.tar.gz` | Unpack it and run `./install.sh`. No password needed. |
+| Windows 10 or 11 | `HeliSim-0.1.0-Windows-Setup.exe` | Double-click and follow the wizard. No administrator password needed. The file is not signed, so Windows may say it protected your PC: choose **More info**, then **Run anyway**. |
+| Debian, Ubuntu, Mint, Pop!_OS | `heli-sim_0.1.0_amd64.deb` | `sudo apt install ./heli-sim_0.1.0_amd64.deb` |
+| Arch, Omarchy, Manjaro, EndeavourOS | `heli-sim-0.1.0-1-x86_64.pkg.tar.zst` | `sudo pacman -U heli-sim-0.1.0-1-x86_64.pkg.tar.zst` |
+| Fedora, openSUSE and any other 64-bit Linux | `heli-sim-0.1.0-linux-x86_64.tar.gz` | Unpack it and run `./install.sh`. No password needed. |
 
 Then start **Heli Sim** from the menu, or type `heli-sim` in a Linux terminal.
 

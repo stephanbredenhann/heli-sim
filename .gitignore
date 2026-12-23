@@ -1,0 +1,14 @@
+.godot/
+bin/
+obj/
+build/
+tools/dl/
+tools/godot/
+tools/blender/
+tools/dotnet/
+*.blend1
+tools/templates/
+dist/
+tools/nsis/
+__pycache__/
+*.mp4

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Heli Sim
+Comment=Fly model helicopters and FPV racing drones
+Exec=heli-sim
+Icon=heli-sim
+Terminal=false
+Categories=Game;Simulation;
+Keywords=rc;helicopter;drone;fpv;radiomaster;edgetx;
+StartupWMClass=Heli Sim
